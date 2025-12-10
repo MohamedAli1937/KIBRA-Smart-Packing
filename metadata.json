@@ -1,0 +1,7 @@
+{
+  "name": "KIBRA",
+  "description": "Intelligent container packing optimization using AI detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
